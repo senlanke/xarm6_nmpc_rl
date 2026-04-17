@@ -1,0 +1,11 @@
+[
+  "tests/test_param_space.py::test_action_to_params_bounds",
+  "tests/test_param_space.py::test_roundtrip_is_finite",
+  "tests/test_param_space.py::test_single_arm_mapper_bounds",
+  "tests/test_pose_utils.py::test_load_target_pose_config",
+  "tests/test_pose_utils.py::test_so3_angle_error_identity",
+  "tests/test_reward_design.py::test_orientation_bonus_only_when_good_and_near",
+  "tests/test_reward_design.py::test_orientation_penalty_stricter_near_goal",
+  "tests/test_rl_env.py::test_env_one_step_episode",
+  "tests/test_single_rl_env.py::test_single_env_one_step_episode"
+]
