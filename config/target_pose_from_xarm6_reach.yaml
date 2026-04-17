@@ -1,0 +1,13 @@
+# Source: xarm6_reach/xarm_rl_reach_target.py (XarmEnv.tf)
+# Same desired end-effector orientation for NMPC+RL project.
+
+target_orientation:
+  rotation_matrix:
+    - [0.0, 0.0, 1.0]
+    - [0.0, -1.0, 0.0]
+    - [1.0, 0.0, 0.0]
+  # scipy quaternion format [x, y, z, w]
+  quaternion_xyzw: [0.70710678, 0.0, 0.70710678, 0.0]
+
+notes:
+  - "Keep this orientation aligned with xarm6_reach/xarm_rl_reach_target.py::XarmEnv.tf"

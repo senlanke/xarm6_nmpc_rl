@@ -1,0 +1,2 @@
+trial,score,final_q_goal_err,final_orientation_error_rad,mean_solve_s,final_progress,orientation_weight_last,near_goal_factor,orientation_penalty_weight_eff,penalty_q_goal_err,penalty_orientation_err,penalty_solve_time,bonus_progress,bonus_orientation_near,bonus_success
+1,-58.66287611775036,1.63692012568943,1.3539903603250847,0.05502738952636719,0.07015985674561544,1010.2623246229792,0.0,6.0,49.1076037706829,10.999739375119516,0.6603286743164063,2.104795702368463,0.0,0.0

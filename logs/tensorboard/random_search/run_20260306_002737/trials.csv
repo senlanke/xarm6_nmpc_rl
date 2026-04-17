@@ -1,0 +1,2 @@
+trial,score,q_err_right,orientation_err,min_capsule_distance_m,mean_solve_right_s,collision_steps,penalty_q_goal_err,penalty_orientation_err,penalty_clearance_deficit,penalty_solve_time,penalty_collision
+1,-61.23591746878162,1.916549867460189,1.2184850502201816,0.17368064077285966,0.07582135200500488,0.0,47.91374668650473,12.184850502201815,0.0,1.1373202800750732,0.0
